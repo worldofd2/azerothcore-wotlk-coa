@@ -1182,6 +1182,7 @@ void ScriptMgr::OnPlayerTakeMailItem(Player* player, Mail const* mail, uint32 it
     CALL_ENABLED_HOOKS(PlayerScript, PLAYERHOOK_ON_TAKE_MAIL_ITEM, script->OnPlayerTakeMailItem(player, mail, itemEntry));
 }
 
+<<<<<<< HEAD
 void ScriptMgr::OnPlayerAfterDestroyItem(Player* player, uint32 itemEntry, ObjectGuid::LowType itemGuid, uint32 count)
 {
     CALL_ENABLED_HOOKS(PlayerScript, PLAYERHOOK_ON_AFTER_DESTROY_ITEM, script->OnPlayerAfterDestroyItem(player, itemEntry, itemGuid, count));
@@ -1220,6 +1221,11 @@ void ScriptMgr::OnPlayerAfterTradeItem(Player* receiver, Player* giver, uint32 i
 void ScriptMgr::OnPlayerAfterTradeMoney(Player* receiver, Player* giver, uint32 money)
 {
     CALL_ENABLED_HOOKS(PlayerScript, PLAYERHOOK_ON_AFTER_TRADE_MONEY, script->OnPlayerAfterTradeMoney(receiver, giver, money));
+=======
+void ScriptMgr::OnPlayerAfterTakeMailItem( Player* player, uint32 itemEntry, uint32 count)
+{
+    CALL_ENABLED_HOOKS(PlayerScript, PLAYERHOOK_ON_AFTER_TAKE_MAIL_ITEM, script->OnPlayerAfterTakeMailItem(player, itemEntry, count));
+>>>>>>> 30290bf094 (Add PLAYERHOOK_ON_AFTER_TAKE_MAIL_ITEM for module support)
 }
 
 bool ScriptMgr::OnPlayerCanTakeQuest(Player const* player, Quest const* quest)

@@ -537,6 +537,7 @@ public: /* PlayerScript */
     void OnPlayerLearnPetTalent(Player* player, Pet* pet, uint32 spellId);
     void OnPlayerLearnTrainerSpell(Player* player, Creature* trainer, uint32 spellId);
     void OnPlayerTakeMailItem(Player* player, Mail const* mail, uint32 itemEntry);
+<<<<<<< HEAD
     void OnPlayerAfterDestroyItem(Player* player, uint32 itemEntry, ObjectGuid::LowType itemGuid, uint32 count);
     void OnPlayerAfterSellItem(Player* player, uint32 itemEntry, ObjectGuid::LowType itemGuid, uint32 count, uint32 money, Creature* vendor);
     void OnPlayerAfterBuyBackItem(Player* player, uint32 itemEntry, ObjectGuid::LowType itemGuid, uint32 count, uint32 price, Creature* vendor);
@@ -545,6 +546,9 @@ public: /* PlayerScript */
     void OnPlayerAfterTakeMailMoney(Player* player, Mail const* mail, uint32 money, CharacterDatabaseTransaction trans);
     void OnPlayerAfterTradeItem(Player* receiver, Player* giver, uint32 itemEntry, ObjectGuid::LowType itemGuid, uint32 count);
     void OnPlayerAfterTradeMoney(Player* receiver, Player* giver, uint32 money);
+=======
+    void OnPlayerAfterTakeMailItem(Player* player, uint32 itemEntry, uint32 count);
+>>>>>>> 30290bf094 (Add PLAYERHOOK_ON_AFTER_TAKE_MAIL_ITEM for module support)
     bool OnPlayerCanTakeQuest(Player const* player, Quest const* quest);
     bool OnPlayerCanRewardQuest(Player const* player, Quest const* quest);
     bool OnPlayerCanRepeatDailyQuest(Player const* player, Quest const* quest);
